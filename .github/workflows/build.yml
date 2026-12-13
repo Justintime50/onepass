@@ -4,11 +4,4 @@ on: [push, pull_request]
 
 jobs:
   sh-checker:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v2
-      - name: Run sh-checker
-        uses: luizm/action-sh-checker@master
-        env:
-          SHFMT_OPTS: -i 4 -d
+    uses: justintime50/composite-actions/.github/workflows/shell-lint.yml@v1
